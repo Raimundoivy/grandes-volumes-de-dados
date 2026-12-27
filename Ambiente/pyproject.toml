@@ -1,0 +1,32 @@
+[project]
+name = "pad-course"
+version = "0.1.0"
+description = "Ambiente único para todos os trabalhos da disciplina Programação para Análise de Dados (IFAM)"
+requires-python = ">=3.13,<3.14"
+dependencies = [
+    "aiohttp",
+    "fastavro==1.14.0",
+    "fsspec",
+    "jupyter==1.1.1",
+    "loky==3.7.0",
+    "matplotlib==3.11.0",
+    "pandas==3.0.3",
+    "pandera",
+    "polars==2.2.0",
+    "pyarrow==27.0.0",
+    "pyspark==4.3.0",
+    "python-snappy==0.7.3",
+    "urllib3==2.7.0",
+]
+
+[dependency-groups]
+dev = [
+    "nbformat==5.10.4",
+    "ruff==0.15.21",
+]
+
+[tool.uv]
+package = false
+
+[tool.ruff]
+target-version = "py313"
